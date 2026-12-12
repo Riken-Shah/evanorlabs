@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
   <rect width="1200" height="630" fill="#FAF9F5"/>
-  <!-- Brand mark + wordmark -->
   <g transform="translate(96, 84)">
     <rect x="0" y="3.5" width="21" height="3.6" rx="1.8" fill="#141413"/>
     <rect x="0" y="14.2" width="15.5" height="3.6" rx="1.8" fill="#141413"/>
@@ -8,14 +7,11 @@
     <circle cx="29.5" cy="16" r="3.3" fill="#D97757"/>
     <text x="48" y="22" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="3.2" fill="#141413">EVANOR LABS</text>
   </g>
-  <!-- Accent hairline -->
-  <rect x="96" y="212" width="44" height="3" rx="1.5" fill="#D97757"/>
-  <!-- Main statement -->
-  <text x="96" y="286" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">We train our own models and create our own</text>
-  <text x="96" y="346" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">evals—<tspan font-style="italic">experimenting with continual learning,</tspan></text>
-  <text x="96" y="406" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" font-style="italic" fill="#141413">SLMs, RL, and weight-space programming.</text>
-  <!-- Footer rule & domain -->
+  <rect x="96" y="206" width="44" height="3" rx="1.5" fill="#D97757"/>
+  <text x="96" y="280" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">We train our own models and create our own</text>
+  <text x="96" y="340" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">evals, <tspan font-style="italic">experimenting with continual learning,</tspan></text>
+  <text x="96" y="400" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" font-style="italic" fill="#141413">SLMs, RL, and weight-space programming.</text>
   <line x1="96" y1="532" x2="1104" y2="532" stroke="#141413" stroke-opacity="0.12" stroke-width="1"/>
-  <text x="96" y="572" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#87867F">Research Lab</text>
+  <text x="96" y="572" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#87867F">Riken Shah · Research Lab</text>
   <text x="1104" y="572" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#5E5D59">evanorlabs.com</text>
 </svg>
