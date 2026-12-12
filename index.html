@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evanor Labs</title>
+  <meta name="description" content="We are a lab coding an RL pipeline and evals—experimenting with everything.">
+
+  <!-- Favicon & App Icons -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#FAF9F5">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://evanorlabs.com">
+  <meta property="og:title" content="Evanor Labs">
+  <meta property="og:description" content="We are a lab coding an RL pipeline and evals—experimenting with everything.">
+  <meta property="og:image" content="https://evanorlabs.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Evanor Labs">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Evanor Labs">
+  <meta name="twitter:description" content="We are a lab coding an RL pipeline and evals—experimenting with everything.">
+  <meta name="twitter:image" content="https://evanorlabs.com/og-image.png">
+
+  <!-- SEO -->
+  <link rel="canonical" href="https://evanorlabs.com">
+  <meta name="robots" content="index, follow">
+
+  <!-- Typography: Editorial Serif + Geometric Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #FAF9F5;
+      --bg-subtle: #F2F0E8;
+      --ink: #141413;
+      --ink-secondary: #5E5D59;
+      --ink-muted: #87867F;
+      --accent: #D97757;
+      --rule: rgba(20, 20, 19, 0.10);
+      --serif: 'Newsreader', 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+      --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      display: flex;
+      flex-direction: column;
+    }
+
+    ::selection {
+      background: rgba(217, 119, 87, 0.22);
+      color: var(--ink);
+    }
+
+    .shell {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 clamp(1.5rem, 5vw, 3.5rem);
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    header {
+      padding-top: clamp(1.75rem, 4vw, 2.75rem);
+      padding-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-mark {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .brand-name {
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+      line-height: 1;
+    }
+
+    .header-meta {
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      padding: clamp(3rem, 10vh, 6rem) 0 clamp(4.5rem, 13vh, 7.5rem);
+    }
+
+    .statement-wrap {
+      max-width: 54rem;
+    }
+
+    .accent-rule {
+      width: 32px;
+      height: 2px;
+      background-color: var(--accent);
+      border-radius: 1px;
+      margin-bottom: clamp(1.5rem, 3.5vw, 2.25rem);
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-optical-sizing: auto;
+      font-size: clamp(1.85rem, 4.1vw, 3.15rem);
+      font-weight: 400;
+      line-height: 1.24;
+      letter-spacing: -0.022em;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    h1 em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--ink);
+    }
+
+    footer {
+      border-top: 1px solid var(--rule);
+      padding: 1.5rem 0 clamp(1.75rem, 4vw, 2.5rem);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.8125rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-domain {
+      color: var(--ink-secondary);
+      font-weight: 400;
+      letter-spacing: 0.01em;
+    }
+
+    @media (max-width: 540px) {
+      .header-meta {
+        display: none;
+      }
+
+      h1 {
+        font-size: clamp(1.65rem, 7.2vw, 2.15rem);
+        line-height: 1.28;
+      }
+
+      footer {
+        font-size: 0.75rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .statement-wrap {
+        animation: rise 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="/" aria-label="Evanor Labs">
+        <svg class="brand-mark" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="3.5" width="14" height="2.4" rx="1.2" fill="#141413"/>
+          <rect x="2" y="10.8" width="10.5" height="2.4" rx="1.2" fill="#141413"/>
+          <rect x="2" y="18.1" width="14" height="2.4" rx="1.2" fill="#141413"/>
+          <circle cx="19.8" cy="12" r="2.2" fill="#D97757"/>
+        </svg>
+        <span class="brand-name">Evanor Labs</span>
+      </a>
+      <span class="header-meta">RL &amp; Evals</span>
+    </header>
+
+    <main>
+      <div class="statement-wrap">
+        <div class="accent-rule" aria-hidden="true"></div>
+        <h1>We are a lab coding an RL pipeline and evals—<em>experimenting with everything.</em></h1>
+      </div>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Evanor Labs</span>
+      <span class="footer-domain">evanorlabs.com</span>
+    </footer>
+  </div>
+</body>
+</html>
