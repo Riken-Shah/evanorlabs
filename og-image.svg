@@ -8,9 +8,9 @@
     <text x="48" y="22" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="3.2" fill="#141413">EVANOR LABS</text>
   </g>
   <rect x="96" y="206" width="44" height="3" rx="1.5" fill="#D97757"/>
-  <text x="96" y="280" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">We train our own models and create our own</text>
-  <text x="96" y="340" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">evals, <tspan font-style="italic">experimenting with continual learning,</tspan></text>
-  <text x="96" y="400" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" font-style="italic" fill="#141413">SLMs, RL, and weight-space programming.</text>
+  <text x="96" y="280" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">We help frontier labs with RL and evals,</text>
+  <text x="96" y="340" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">and run our own experiments across <tspan font-style="italic">continual</tspan></text>
+  <text x="96" y="400" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" font-style="italic" fill="#141413">learning, SLMs, and weight-space programming.</text>
   <line x1="96" y1="532" x2="1104" y2="532" stroke="#141413" stroke-opacity="0.12" stroke-width="1"/>
   <text x="96" y="572" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#87867F">Riken Shah · Research Lab</text>
   <text x="1104" y="572" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#5E5D59">evanorlabs.com</text>
