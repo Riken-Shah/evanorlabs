@@ -9,12 +9,13 @@
     <text x="48" y="22" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="3.2" fill="#141413">EVANOR LABS</text>
   </g>
   <!-- Accent hairline -->
-  <rect x="96" y="232" width="44" height="3" rx="1.5" fill="#D97757"/>
+  <rect x="96" y="212" width="44" height="3" rx="1.5" fill="#D97757"/>
   <!-- Main statement -->
-  <text x="96" y="308" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="52" font-weight="400" fill="#141413">We are a lab coding an RL pipeline</text>
-  <text x="96" y="376" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="52" font-weight="400" fill="#141413">and evals—<tspan font-style="italic">experimenting with everything.</tspan></text>
+  <text x="96" y="286" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">We train our own models and create our own</text>
+  <text x="96" y="346" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" fill="#141413">evals—<tspan font-style="italic">experimenting with continual learning,</tspan></text>
+  <text x="96" y="406" font-family="Georgia, Iowan Old Style, Times New Roman, serif" font-size="44" font-weight="400" font-style="italic" fill="#141413">SLMs, RL, and weight-space programming.</text>
   <!-- Footer rule & domain -->
   <line x1="96" y1="532" x2="1104" y2="532" stroke="#141413" stroke-opacity="0.12" stroke-width="1"/>
-  <text x="96" y="572" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#87867F">RL &amp; Evals</text>
+  <text x="96" y="572" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#87867F">Research Lab</text>
   <text x="1104" y="572" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="18" fill="#5E5D59">evanorlabs.com</text>
 </svg>
